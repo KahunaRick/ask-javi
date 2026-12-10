@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Ask Javi™ — Advice Nobody Asked For</title>
+<meta name="description" content="Weight loss. Health. Money. Corn. Baseball. Corruption. Javi has advice for all of it, and you didn't ask. Oops Wrong Thread's finest.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ask Javi™ — Advice Nobody Asked For">
+<meta property="og:description" content="Need weight loss advice? I got you! Need to know which corn is better? Swipe your card!">
+<meta property="og:image" content="https://ask-javi.onrender.com/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ask-javi.onrender.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ask-javi.onrender.com/img/og.jpg">
+<meta name="theme-color" content="#ffd23f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10142e;--navy2:#1b2150;--corn:#ffd23f;--corn2:#ffb800;--red:#ff4136;--cream:#fff5d6;--green:#1fd37a;--ink:#161616;
+--head:'Anton','Impact','Arial Narrow',sans-serif;--body:'DM Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--mark:'Permanent Marker','Comic Sans MS',cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--cream);color:var(--ink);line-height:1.5;overflow-x:hidden;font-size:16px}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--head);font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1.02}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 18px}
+section{padding:56px 0;position:relative}
+.eyebrow{font-family:var(--mark);color:var(--red);font-size:20px;transform:rotate(-2deg);display:inline-block;margin-bottom:6px}
+.sec-title{font-size:clamp(34px,8.5vw,64px);margin-bottom:10px}
+.sec-sub{font-size:17px;max-width:620px;opacity:.85;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--head);text-transform:uppercase;font-size:20px;letter-spacing:.03em;padding:15px 24px;border:3px solid var(--ink);border-radius:14px;background:var(--corn);color:var(--ink);cursor:pointer;box-shadow:0 5px 0 var(--ink);transition:transform .08s,box-shadow .08s;text-decoration:none;-webkit-tap-highlight-color:transparent;min-height:52px}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+.btn.red{background:var(--red);color:#fff}
+.btn.dark{background:var(--navy);color:var(--corn)}
+.btn.big{font-size:26px;padding:20px 30px;width:100%}
+/* ticker */
+.ticker{background:var(--ink);color:var(--corn);overflow:hidden;white-space:nowrap;font-family:var(--head);font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:9px 0;border-bottom:3px solid var(--corn2)}
+.ticker div{display:inline-block;padding-left:100%;animation:tick 38s linear infinite}
+.ticker span{margin-right:34px}.ticker b{color:var(--red);font-weight:400}
+@keyframes tick{to{transform:translateX(-100%)}}
+/* hero */
+.hero{background:radial-gradient(circle at 85% 10%,#ffe47a 0,transparent 45%),var(--corn);padding:34px 0 60px;border-bottom:4px solid var(--ink);overflow:hidden}
+.hero-grid{display:grid;gap:30px}
+.badge{display:inline-block;background:var(--ink);color:var(--corn);font-family:var(--head);text-transform:uppercase;padding:6px 12px;border-radius:99px;font-size:13px;letter-spacing:.1em;margin-bottom:14px}
+.hero h1{font-size:clamp(58px,19vw,150px);line-height:.88;text-shadow:4px 4px 0 #fff}
+.hero h1 small{display:block;font-size:.34em;color:var(--red);text-shadow:none;margin-top:8px;letter-spacing:.02em}
+.tm{font-size:.28em;vertical-align:top;position:relative;top:.2em}
+.hero p.lead{font-size:19px;font-weight:500;margin:18px 0 22px;max-width:520px}
+.hero .quote{font-family:var(--mark);font-size:22px;line-height:1.25;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:14px 16px;transform:rotate(-1.2deg);box-shadow:6px 6px 0 var(--ink);margin-bottom:22px}
+.hero .quote em{color:var(--red);font-style:normal}
+.cta-row{display:flex;flex-direction:column;gap:12px}
+.chat{background:#000;border-radius:28px;border:4px solid var(--ink);padding:14px 12px 16px;box-shadow:10px 10px 0 var(--ink);max-width:420px;width:100%;margin:0 auto;transform:rotate(1.5deg);color:#fff}
+.chat .top{text-align:center;font-size:12px;color:#aaa;margin-bottom:10px}
+.chat .top b{display:inline-block;background:#222;color:#fff;border-radius:99px;padding:4px 12px;font-size:13px;margin-top:3px}
+.msg{max-width:84%;padding:9px 13px;border-radius:19px;margin:5px 0;font-size:15.5px;line-height:1.3;background:#26262a;opacity:0;transform:translateY(8px);animation:pop .4s forwards}
+.msg.me{background:#0a84ff;margin-left:auto}
+.msg small{display:block;font-size:11px;color:#9a9aa0;margin:7px 0 -2px 6px}
+.who{font-size:11px;color:#9a9aa0;margin:8px 0 -2px 8px}
+.msg:nth-of-type(1){animation-delay:.3s}.msg:nth-of-type(2){animation-delay:1.1s}.msg:nth-of-type(3){animation-delay:1.9s}.msg:nth-of-type(4){animation-delay:2.7s}.msg:nth-of-type(5){animation-delay:3.5s}
+@keyframes pop{to{opacity:1;transform:none}}
+.typing{display:inline-flex;gap:4px;background:#26262a;border-radius:18px;padding:11px 14px;margin:6px 0 0}
+.typing i{width:8px;height:8px;border-radius:50%;background:#8e8e93;animation:bl 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes bl{0%,60%,100%{opacity:.25;transform:none}30%{opacity:1;transform:translateY(-4px)}}
+/* advice generator */
+.gen{background:var(--navy);color:#fff;border-bottom:4px solid var(--ink)}
+.gen .sec-title{color:var(--corn)}
+.gen-box{background:#fff;color:var(--ink);border:4px solid var(--corn);border-radius:20px;padding:22px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:10px;margin-bottom:16px;position:relative}
+.gen-box .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#777;font-weight:700}
+.gen-box .adv{font-family:var(--mark);font-size:clamp(22px,5.4vw,34px);line-height:1.2}
+.gen-box .ps{font-size:13px;color:var(--red);font-weight:700}
+.stamp{position:absolute;right:10px;top:-16px;background:var(--red);color:#fff;font-family:var(--head);padding:4px 10px;transform:rotate(5deg);font-size:14px;border:2px solid #fff;letter-spacing:.06em}
+/* meme */
+.meme{background:#fff;border-bottom:4px solid var(--ink)}
+.meme-grid{display:grid;gap:26px;align-items:center}
+.meme figure{max-width:340px;margin:0 auto;border:4px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:10px 10px 0 var(--corn2);transform:rotate(-1.5deg);background:#000}
+.meme figcaption{font-size:12px;background:var(--ink);color:#ddd;padding:6px 10px;text-align:center}
+.compare{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.compare th,.compare td{padding:11px 10px;border-bottom:2px dashed #ccc;text-align:left;vertical-align:top}
+.compare th{font-family:var(--head);font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:15px}
+.compare td:last-child{font-weight:700;color:var(--red)}
+/* pricing */
+.price-grid{display:grid;gap:22px}
+.card{background:#fff;border:4px solid var(--ink);border-radius:20px;padding:22px 18px 20px;box-shadow:7px 7px 0 var(--ink);position:relative;display:flex;flex-direction:column}
+.card .ic{font-size:44px;line-height:1}
+.card h3{font-size:28px;margin:8px 0 4px}
+.card .tag{font-size:13px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.06em}
+.card .price{font-family:var(--head);font-size:42px;margin:12px 0 2px;line-height:1}
+.card .price small{font-family:var(--body);font-size:13px;font-weight:500;opacity:.7;display:block;margin-top:3px}
+.card ul{list-style:none;margin:12px 0 18px;font-size:15px}
+.card li{padding:6px 0 6px 26px;position:relative;border-bottom:1px dotted #bbb}
+.card li:before{content:"✔";position:absolute;left:0;color:var(--green);font-weight:900}
+.card li.x:before{content:"✘";color:var(--red)}
+.card .btn{margin-top:auto;font-size:18px}
+.ribbon{position:absolute;top:-14px;left:14px;background:var(--red);color:#fff;font-family:var(--head);font-size:13px;letter-spacing:.08em;padding:5px 12px;border:3px solid var(--ink);transform:rotate(-3deg)}
+.card.pop{background:var(--corn)}
+/* corn */
+.corn{background:var(--navy);color:#fff;border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}
+.corn .sec-title{color:var(--corn)}.corn .eyebrow{color:var(--corn)}
+.choices{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:22px}
+.choice{background:var(--navy2);border:3px solid #3a4180;color:#fff;border-radius:16px;padding:14px;display:flex;align-items:center;gap:14px;text-align:left;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:.15s;min-height:72px}
+.choice .e{font-size:38px}
+.choice b{font-family:var(--head);font-weight:400;text-transform:uppercase;font-size:22px;letter-spacing:.03em;display:block}
+.choice span.d{font-size:13.5px;opacity:.8;display:block}
+.choice[aria-pressed=true]{background:var(--corn);color:var(--ink);border-color:#fff;transform:scale(1.02);box-shadow:0 0 0 4px var(--corn2)}
+.pos{background:#0a0d22;border:3px solid #3a4180;border-radius:22px;padding:20px 16px;position:relative;overflow:hidden}
+.pos .hdr{display:flex;justify-content:space-between;align-items:center;font-family:var(--head);letter-spacing:.08em;text-transform:uppercase;font-size:14px;color:#8e95d8;margin-bottom:14px}
+.led{width:14px;height:14px;border-radius:50%;background:#444;display:inline-block;margin-left:6px;vertical-align:middle}
+.led.go{background:var(--green);box-shadow:0 0 14px var(--green)}.led.bad{background:var(--red);box-shadow:0 0 14px var(--red)}.led.wait{background:var(--corn);box-shadow:0 0 14px var(--corn);animation:bl .6s infinite}
+.slotzone{position:relative;height:150px;touch-action:none}
+.reader{position:absolute;left:0;right:0;top:78px;height:62px;background:linear-gradient(#2b3270,#161a40);border:3px solid #3a4180;border-radius:12px;z-index:2;pointer-events:none}
+.reader:after{content:"SWIPE HERE →";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--head);letter-spacing:.2em;color:#5a62b5;font-size:15px}
+.fcard{position:absolute;left:8px;top:0;width:210px;height:128px;border-radius:14px;background:linear-gradient(135deg,var(--corn),var(--corn2) 60%,#ff9a00);border:3px solid var(--ink);color:var(--ink);padding:10px 12px;z-index:1;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.fcard .chip{width:34px;height:26px;border-radius:5px;background:linear-gradient(135deg,#eee,#aaa);border:2px solid #7a6a20;margin-top:2px}
+.fcard .nm{font-family:var(--head);letter-spacing:.1em;font-size:14px;position:absolute;left:12px;top:46px}
+.fcard .sm{font-size:10.5px;font-weight:700;position:absolute;left:12px;bottom:10px;letter-spacing:.06em}
+.fcard .lg{position:absolute;right:12px;top:8px;font-family:var(--head);font-size:18px}
+.fcard.run{transition:transform .9s cubic-bezier(.5,0,.3,1);z-index:3}
+.hint{text-align:center;font-size:13px;color:#8e95d8;margin-top:6px}
+.status{margin-top:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:#9dffc9;min-height:92px;line-height:1.55}
+.status div{opacity:0;animation:pop .3s forwards}
+.status .bad{color:#ff8a82}.status .y{color:var(--corn)}
+.verdict{margin-top:16px;background:var(--cream);color:var(--ink);border:4px solid var(--corn);border-radius:18px;padding:18px;display:none;position:relative}
+.verdict.show{display:block;animation:pop .4s forwards}
+.verdict h3{font-size:28px;margin-bottom:6px}
+.verdict .big-e{font-size:50px;float:right;margin:-8px 0 0 10px}
+.verdict .fine{font-size:12px;opacity:.6;margin-top:8px}
+.bars{margin-top:14px}
+.bar{display:flex;align-items:center;gap:10px;font-size:14px;margin:7px 0}
+.bar label{width:96px;font-weight:700;flex:none}
+.bar .trk{flex:1;background:#ddd;border-radius:99px;height:20px;overflow:hidden;border:2px solid var(--ink)}
+.bar .trk i{display:block;height:100%;background:var(--corn2);width:0;transition:width 1.2s}
+.bar em{font-style:normal;width:46px;font-size:13px;font-weight:700;text-align:right}
+/* corruption */
+.corr{background:#fff;border-bottom:4px solid var(--ink)}
+.board{list-style:none;counter-reset:r;display:grid;gap:12px}
+.board li{counter-increment:r;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center;background:var(--cream);border:3px solid var(--ink);border-radius:16px;padding:12px;box-shadow:4px 4px 0 var(--ink)}
+.board li:before{content:"#" counter(r);font-family:var(--head);font-size:30px;color:var(--red);text-align:center}
+.board h3{font-size:21px;margin-bottom:2px}
+.board p{font-size:14px;opacity:.85}
+.meter{height:12px;background:#ddd;border:2px solid var(--ink);border-radius:99px;margin-top:8px;overflow:hidden;position:relative}
+.meter i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--green),var(--corn),var(--red));width:0;transition:width 1.3s}
+.meter-lbl{display:flex;justify-content:space-between;font-size:11px;font-weight:700;margin-top:3px;opacity:.7}
+.jesus{margin-top:28px;text-align:center;background:var(--navy);color:#fff;border-radius:20px;padding:22px 16px;border:4px solid var(--ink)}
+.jesus p{margin:6px 0 14px;opacity:.85}
+.jesus .count{font-family:var(--head);font-size:56px;color:var(--corn);line-height:1}
+.shake{animation:sh .35s}
+@keyframes sh{20%{transform:translateX(-7px) rotate(-1deg)}40%{transform:translateX(7px) rotate(1deg)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+/* stats */
+.stats{background:var(--corn);border-bottom:4px solid var(--ink)}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:14px 10px;text-align:center;box-shadow:4px 4px 0 var(--ink)}
+.stat b{font-family:var(--head);font-weight:400;font-size:clamp(30px,9vw,46px);display:block;line-height:1.05}
+.stat span{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+/* press */
+.press{background:var(--cream);border-bottom:4px solid var(--ink)}
+.press-grid{display:grid;gap:26px;align-items:center}
+.press figure{max-width:520px;margin:0 auto;border:4px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:10px 10px 0 var(--ink);transform:rotate(1.2deg);background:#fff}
+.press blockquote{font-family:var(--mark);font-size:22px;line-height:1.3;border-left:6px solid var(--red);padding-left:14px;margin:12px 0}
+/* testimonials */
+.testi{background:var(--navy);color:#fff;border-bottom:4px solid var(--ink)}
+.testi .sec-title{color:var(--corn)}
+.t-grid{display:grid;gap:18px}
+.t{background:#fff;color:var(--ink);border-radius:18px;padding:18px;border:4px solid var(--corn);position:relative}
+.t .stars{color:var(--corn2);letter-spacing:2px;font-size:20px}.t .stars i{color:#ccc;font-style:normal}
+.t q{display:block;font-size:17px;font-weight:500;margin:8px 0 10px;quotes:none}
+.t .by{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px}
+.av{width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;font-family:var(--head);display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.t .reply{margin-top:12px;background:#f1f1f1;border-left:5px solid var(--navy);padding:9px 11px;font-size:14px;border-radius:0 10px 10px 0}
+.t .reply b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+/* faq */
+.faq{background:#fff;border-bottom:4px solid var(--ink)}
+details{border:3px solid var(--ink);border-radius:14px;margin-bottom:12px;background:var(--cream);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px 46px 16px 16px;font-weight:900;font-size:17px;position:relative;-webkit-tap-highlight-color:transparent}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-family:var(--head);font-size:30px;color:var(--red);transition:.2s}
+details[open] summary:after{content:"–"}
+details[open] summary{background:var(--corn)}
+details p{padding:14px 16px 16px;font-size:16px}
+/* share */
+.share{background:var(--red);color:#fff;text-align:center;border-bottom:4px solid var(--ink);overflow:hidden}
+.share .sec-title{font-size:clamp(38px,10vw,84px);text-shadow:4px 4px 0 var(--ink)}
+.share p{font-size:18px;max-width:560px;margin:0 auto 24px;font-weight:500}
+.share .btn{max-width:560px;margin:0 auto}
+.share .alt{margin-top:16px;font-size:13px;opacity:.9}
+.share .linkbox{display:inline-block;background:rgba(0,0,0,.25);border-radius:10px;padding:6px 12px;margin-top:6px;font-family:ui-monospace,Menlo,monospace;word-break:break-all}
+footer{background:var(--ink);color:#aaa;padding:30px 0 90px;font-size:12.5px;text-align:center}
+footer b{color:var(--corn)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,120px);background:var(--ink);color:#fff;border:3px solid var(--corn);padding:13px 18px;border-radius:14px;z-index:99;font-weight:700;transition:transform .35s;max-width:92vw;text-align:center;font-size:15px}
+.toast.show{transform:translate(-50%,0)}
+.float{position:fixed;right:12px;bottom:12px;z-index:50;font-size:14px;padding:11px 14px;min-height:0;border-radius:99px;box-shadow:0 4px 0 var(--ink)}
+@media (min-width:760px){
+ .wrap{padding:0 32px}section{padding:84px 0}
+ .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
+ .cta-row{flex-direction:row}
+ .meme-grid,.press-grid{grid-template-columns:1fr 1fr;gap:56px}
+ .price-grid{grid-template-columns:repeat(2,1fr)}
+ .choices{grid-template-columns:repeat(3,1fr)}
+ .choice{flex-direction:column;text-align:center;padding:20px 12px}
+ .t-grid{grid-template-columns:repeat(3,1fr)}
+ .stat-grid{grid-template-columns:repeat(4,1fr)}
+ .board{grid-template-columns:1fr 1fr}
+ .slotzone{max-width:520px;margin:0 auto}
+ .fcard{width:230px}
+ .gen-box{min-height:170px;padding:30px}
+}
+@media (min-width:1100px){.price-grid{grid-template-columns:repeat(4,1fr)}.card h3{font-size:25px}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<div class="ticker"><div>
+<span><b>●</b> Now accepting clients who did not ask</span><span><b>●</b> Weight loss · Health · Money · Corn · Baseball · Corruption</span><span><b>●</b> "I called to confirm."</span><span><b>●</b> Advice is free. Regret is extra.</span><span><b>●</b> Wrong thread? Right advice.</span>
+</div></div>
+
+<header class="hero"><div class="wrap hero-grid">
+<div>
+ <span class="badge">As seen in: Oops Wrong Thread (daily)</span>
+ <h1>Ask<br>Javi<span class="tm">™</span><small>Advice nobody asked for.<br>Delivered anyway.</small></h1>
+ <p class="lead">Weight loss. Health. Money. Corn. Baseball. Corruption. If you're in the thread, you're already a client. No intake form. No consent. Just vibes and a very confident opinion.</p>
+ <div class="quote">“Need weight loss advice? <em>I got you!</em><br>Need to know which corn is better? <em>Swipe your card!</em>”</div>
+ <div class="cta-row">
+  <a class="btn red" href="#corn">Which corn is better? →</a>
+  <button class="btn dark" data-share>📲 Share it</button>
+ </div>
+</div>
+<div class="chat" aria-label="Fake group chat">
+ <div class="top">Oops Wrong Thread<br><b>Javier Rosas · Typing…</b></div>
+ <div class="who">Nathan</div>
+ <div class="msg">I didn't ask anything.</div>
+ <div class="who" style="text-align:right;margin-right:8px;margin-left:0">Javi</div>
+ <div class="msg me">Don't hate me just because I give you the play by play</div>
+ <div class="msg me">It is what it is.</div>
+ <div class="who">Hector</div>
+ <div class="msg">your play by play is a baseball game while we're watching football</div>
+ <div class="msg me">And that ball off of Canseco's head was not a home run either.</div>
+ <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+</div></header>
+
+<section class="gen"><div class="wrap">
+ <span class="eyebrow" style="color:var(--corn)">Free sample</span>
+ <h2 class="sec-title">Get advice you didn't ask for</h2>
+ <p class="sec-sub">One tap. Instant, unsolicited wisdom. Javi's response time is 0 seconds because he was already typing.</p>
+ <div class="gen-box" id="genbox"><span class="stamp">NOT REQUESTED</span><div class="lbl" id="genlbl">Advice #1 · for you specifically</div><div class="adv" id="adv">Tap the button. Javi has thoughts.</div><div class="ps" id="advps"></div></div>
+ <button class="btn big" id="genbtn">Give me advice (I didn't ask)</button>
+</div></section>
+
+<section class="meme"><div class="wrap meme-grid">
+ <figure><img src="img/meme.jpg" width="768" height="1024" alt="Meme: when your therapist charges $300 an hour for advice to heal your trauma and fix your portfolio" loading="lazy"><figcaption>Actual footage of a $300/hr session. Javi does this for $0.</figcaption></figure>
+ <div>
+  <span class="eyebrow">Why pay more?</span>
+  <h2 class="sec-title">Therapist: $300/hr.<br>Javi: free.</h2>
+  <p class="sec-sub" style="margin-bottom:12px">Heals your trauma. Fixes your portfolio. Settles the corn debate. All in one thread, whether you opened it or not.</p>
+  <table class="compare">
+   <tr><th></th><th>Therapist</th><th>Javi</th></tr>
+   <tr><td>Rate</td><td>$300/hr</td><td>$0 (+ emotional cost)</td></tr>
+   <tr><td>Wait time</td><td>3 weeks</td><td>Already typing</td></tr>
+   <tr><td>Listens to you</td><td>Yes</td><td>Skims</td></tr>
+   <tr><td>Asked for?</td><td>Yes</td><td>Never</td></tr>
+   <tr><td>Portfolio fixed?</td><td>Allegedly</td><td>"Lows and highs"</td></tr>
+  </table>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <span class="eyebrow">Services</span>
+ <h2 class="sec-title">Pick your advice.<br>We'll pick it for you.</h2>
+ <p class="sec-sub">All packages come with a free follow-up text, a second follow-up text, and a voice memo you did not request.</p>
+ <div class="price-grid">
+  <article class="card pop"><span class="ribbon">MOST ASKED-FOR* </span><div class="ic">🥗</div><h3>Weight Loss Coaching</h3><div class="tag">Do as I say…</div>
+   <div class="price">$0<small>per pound · results may vary · coach's results also vary</small></div>
+   <ul><li>Daily "have you walked today?" texts</li><li>Opinions on your lunch (all of them)</li><li>Fully certified by his own confidence</li><li class="x">Gym membership not included</li></ul>
+   <button class="btn" data-toast="Coaching begins immediately. You can't opt out. Drink some water.">Start losing (it's free)</button></article>
+  <article class="card"><div class="ic">₿</div><h3>Bitcoin Bagholding Masterclass</h3><div class="tag">Are you still holding?</div>
+   <div class="price">$125,000<small>(2 BTC · bought at the top · "Oh ok.")</small></div>
+   <ul><li>Module 1: Look at the lows</li><li>Module 2: Look at the highs</li><li>Module 3: Ask "are you still holding?"</li><li>Module 4: Say "Oh ok."</li><li class="x">Refund policy: hold</li></ul>
+   <button class="btn" data-toast="Enrollment confirmed. Are you still holding? Oh ok.">Enroll &amp; hold</button></article>
+  <article class="card"><div class="ic">📞</div><h3>Cream of Corn Verification Hotline</h3><div class="tag">"I called to confirm."</div>
+   <div class="price">1 call<small>per fact · 100% confirmed · Stubriks has no cream of corn</small></div>
+   <ul><li>Javi phones the restaurant himself</li><li>Report delivered, with attitude</li><li>"I don't know where you're getting your information"</li><li class="x">Catering: not offered. Confirmed.</li></ul>
+   <button class="btn" data-toast="Calling Stubriks… they do not have cream of corn. I called to confirm.">Verify my corn</button></article>
+  <article class="card"><div class="ic">⚾</div><h3>Play-by-Play During Football</h3><div class="tag">Wrong sport, right passion</div>
+   <div class="price">Free<small>mandatory · nobody opted in · it is what it is</small></div>
+   <ul><li>Live baseball commentary over the football game</li><li>Replays of calls from 1988</li><li>Ruling on that ball off Canseco's head</li><li class="x">Mute button not recognized</li></ul>
+   <button class="btn" data-toast="That ball off of Canseco's head was NOT a home run. Case closed.">Start the broadcast</button></article>
+ </div>
+ <p style="font-size:12px;opacity:.6;margin-top:16px">*Asked for by no one. Javi's expert opinion is that this is irrelevant.</p>
+</div></section>
+
+<section class="corn" id="corn"><div class="wrap">
+ <span class="eyebrow">The Great Corn Debate</span>
+ <h2 class="sec-title">Need to know which corn is better?<br>Swipe your card!</h2>
+ <p class="sec-sub" style="color:#c8cdf5">Pick a corn. Swipe the card. Javi will call to confirm. 100% fake: nothing is typed, stored, sent or charged. The card is a cartoon.</p>
+ <div class="choices" id="choices">
+  <button class="choice" data-c="creamed" aria-pressed="false"><span class="e">🥣</span><span><b>Cream of Corn</b><span class="d">The legend. The myth. Not at Stubriks.</span></span></button>
+  <button class="choice" data-c="elote" aria-pressed="false"><span class="e">🌽</span><span><b>Elote</b><span class="d">Street corn. Mayo, cotija, chili, respect.</span></span></button>
+  <button class="choice" data-c="canned" aria-pressed="false"><span class="e">🥫</span><span><b>Canned Corn</b><span class="d">Shelf-stable. Opinions aren't.</span></span></button>
+ </div>
+ <div class="pos" id="pos">
+  <div class="hdr"><span>Javi Pay™ Terminal</span><span>STATUS <i class="led" id="led"></i></span></div>
+  <div class="slotzone" id="slotzone"><div class="reader"></div>
+   <div class="fcard" id="fcard"><span class="lg">JAVI</span><div class="chip"></div><div class="nm">NOT A REAL CARD</div><div class="sm">VALID THRU: NEVER · $0.00 LIMIT</div></div></div>
+  <div class="hint" id="hint">① Pick a corn  ② Drag the card across the reader (or tap the button)</div>
+  <button class="btn big" id="swipebtn" style="margin-top:16px">Swipe card</button>
+  <div class="status" id="status" aria-live="polite"></div>
+ </div>
+ <div class="verdict" id="verdict">
+  <div class="big-e" id="ve">🌽</div><h3 id="vt"></h3><p id="vp"></p>
+  <div class="bars" id="bars"></div>
+  <div class="fine">Total charged: <b>$0.00</b>. No card number, name or data was collected, stored or sent. It's a joke. Nathan is still wrong.</div>
+ </div>
+</div></section>
+
+<section class="corr"><div class="wrap">
+ <span class="eyebrow">Official rankings</span>
+ <h2 class="sec-title">The Corruption Board</h2>
+ <p class="sec-sub">Ranked by Javi, who has levels. Hector's position on all of this: <b>"Corruption is corruption."</b> Javi's response: <b>"Corruption is Corruption Hectoe."</b></p>
+ <ol class="board" id="board"></ol>
+ <div class="jesus" id="jesus"><h3 style="color:var(--corn);font-size:26px">Reaction button</h3><p>When the rankings are just too much.</p><div class="count" id="jcount">0</div><p style="margin:2px 0 14px;font-size:13px">times someone said it</p>
+  <button class="btn red" id="jbtn">Geeezus Christ!!!!</button></div>
+</div></section>
+
+<section class="stats"><div class="wrap">
+ <span class="eyebrow" style="color:var(--ink)">By the numbers</span>
+ <h2 class="sec-title">Verified results</h2>
+ <div class="stat-grid">
+  <div class="stat"><b>0</b><span>Times anyone asked</span></div>
+  <div class="stat"><b>∞</b><span>Advice delivered</span></div>
+  <div class="stat"><b>$125K</b><span>Bitcoin entry price</span></div>
+  <div class="stat"><b>0</b><span>Stubriks cream of corn</span></div>
+  <div class="stat"><b>1</b><span>Phone calls to confirm</span></div>
+  <div class="stat"><b>4</b><span>Points per rebuttal</span></div>
+  <div class="stat"><b>0</b><span>Baseball games on the TV</span></div>
+  <div class="stat"><b>100%</b><span>Javi approval rating</span></div>
+ </div>
+</div></section>
+
+<section class="press"><div class="wrap press-grid">
+ <figure><img src="img/news.jpg" width="875" height="1020" alt="Newspaper front page: Cream of Corn Joke Ruins Christmas Party. Six Santas, zero Christmas spirit." loading="lazy"></figure>
+ <div>
+  <span class="eyebrow">As seen in the press</span>
+  <h2 class="sec-title">Cream of corn joke ruins Christmas party</h2>
+  <blockquote>“Six Santas. Zero Christmas spirit.”</blockquote>
+  <p>The Oops Wrong Thread Headlines is calling it the most devastating cream-of-corn situation in the history of the group chat. Javi, reached for comment, said: <b>"I called to confirm."</b> Nathan could not be reached because he is, quote, <b>"a liar now."</b></p>
+ </div>
+</div></section>
+
+<section class="testi"><div class="wrap">
+ <span class="eyebrow" style="color:var(--corn)">Customer love</span>
+ <h2 class="sec-title">Testimonials</h2>
+ <p class="sec-sub" style="color:#c8cdf5">100% real* reviews from satisfied (forced) clients.</p>
+ <div class="t-grid">
+  <div class="t"><div class="stars">★<i>★★★★</i></div><q>I asked for a catering recommendation. I got a full investigation, a phone call, and a character assessment. Never again.</q><div class="by"><span class="av">N</span>Nathan · Corn Customer</div><div class="reply"><b>Javi replied</b>Stubriks does not offer cream of corn. I called to confirm.</div></div>
+  <div class="t"><div class="stars">★<i>★★★★</i></div><q>Corruption is corruption. This website is also corruption. Gtfoh.</q><div class="by"><span class="av" style="background:var(--navy)">H</span>Hector · Corruption Level 2</div><div class="reply"><b>Javi replied</b>Princess Hector has levels of corruption and acceptance of corruption?</div></div>
+  <div class="t"><div class="stars">★★★★★</div><q>lol</q><div class="by"><span class="av" style="background:#6b4fbb">F</span>Frank · Verified Bystander</div><div class="reply"><b>Javi replied</b>LMFAO!!!!!!</div></div>
+ </div>
+ <p style="font-size:12px;opacity:.6;margin-top:14px;color:#c8cdf5">*Real as in "typed by Rick." Nathan's 1 star is the best he could do.</p>
+</div></section>
+
+<section class="faq"><div class="wrap">
+ <span class="eyebrow">FAQ</span>
+ <h2 class="sec-title">Questions nobody asked</h2>
+ <p class="sec-sub">Javi already answered them anyway.</p>
+ <details><summary>Is Javi a licensed advisor?</summary><p>He is licensed to text. Financially, medically and culinarily he is certified by his own confidence, which is accredited by him.</p></details>
+ <details><summary>How do I make the advice stop?</summary><p>Reply "STOP". Javi will respond with four numbered points about why you should not say that. Point 4: "Stop giving stupid advice." (He'll leave that one for you.)</p></details>
+ <details><summary>Does Javi take criticism well?</summary><p>He says <b>"The passive aggression is real."</b> and then <b>"I have laid off of you."</b> Please allow 3 to 5 minutes before the next one.</p></details>
+ <details><summary>Will Javi fire back?</summary><p>Only if you initiate. <i>I only jab back if you initiate.</i> You initiated. You're reading this.</p></details>
+ <details><summary>Is the cream of corn at Stubriks?</summary><p>No. He called. They don't offer catering and they don't offer cream of corn. If you disagree, he'd like to know where you're getting your information, Nathan.</p></details>
+ <details><summary>Was that a home run off Canseco's head?</summary><p>It was not. Please stop asking. It is what it is.</p></details>
+ <details><summary>What does GTFOHWTDS mean?</summary><p>Classified. Javi coined it, used it once, and moved on. Researchers are still working on the "WTDS."</p></details>
+ <details><summary>Can I pay by card?</summary><p>The card machine is a cartoon. Nothing is charged, collected or stored. Please stop swiping. Seriously. (The only real money here is somebody's Bitcoin.)</p></details>
+ <details><summary>I'm in the wrong thread.</summary><p>Every thread is the wrong thread. That's the brand.</p></details>
+</div></section>
+
+<section class="share" id="share"><div class="wrap">
+ <span class="eyebrow" style="color:var(--corn)">Final advice</span>
+ <h2 class="sec-title">Share it.</h2>
+ <p>Drop it in the group chat. Tag Nathan. Wait for the "who sent this" texts. Javi is going to find out and respond with a numbered list.</p>
+ <button class="btn big dark" data-share>📲 Share Ask Javi</button>
+ <div class="alt">No share sheet? We'll copy the link:<br><span class="linkbox" id="linkbox"></span></div>
+</div></section>
+
+<footer><div class="wrap">
+ <p><b>ASK JAVI™</b> · Not financial, medical, culinary or baseball advice. Not a real business. Not affiliated with Stubriks, Canseco, or the Federal Reserve.</p>
+ <p style="margin-top:8px">A private roast made with love for the Oops Wrong Thread group. Nothing here collects data. Please don't post it anywhere public.</p>
+</div></footer>
+
+<button class="btn red float" data-share aria-label="Share this page">📲 Share</button>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)};
+var toastEl=$('#toast'),tt;
+function toast(m){toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove('show')},3200)}
+document.querySelectorAll('[data-toast]').forEach(function(b){b.addEventListener('click',function(){toast(b.getAttribute('data-toast'))})});
+
+/* share */
+var url=location.href.split('#')[0];
+$('#linkbox').textContent=url;
+function copy(t){
+ if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t)}
+ return new Promise(function(res,rej){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?res():rej()}catch(e){rej(e)}document.body.removeChild(a)});
+}
+document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+ var data={title:'Ask Javi™',text:'Need weight loss advice? I got you! Need to know which corn is better? Swipe your card!',url:url};
+ if(navigator.share){navigator.share(data).catch(function(e){if(e&&e.name==='AbortError')return;copy(url).then(function(){toast('Link copied. Paste it in the thread.')},function(){toast('Copy this link: '+url)})})}
+ else{copy(url).then(function(){toast('Link copied. Paste it in the thread. 📋')},function(){toast('Copy this link: '+url)})}
+})});
+
+/* advice generator */
+var advice=[
+["Drink water. Then drink more water. Then tell me what you ate.","Javi has called to confirm you ate it."],
+["Never take financial advice from anyone who isn't me.","This is financial advice."],
+["Don't buy the dip. Look at the lows and the highs. Ignore the middle.","The middle is where the money lives. Ignore that, too."],
+["Are you still holding? Oh ok.","Wait. Hold. Wait. Sell. Hold."],
+["Cream of corn is a lifestyle, not a catering option.","Stubriks agrees. I called to confirm."],
+["That wasn't a home run either.","He's been saying this since 1988."],
+["Walk 10,000 steps today. I'll supervise from the couch.","Supervision is also a sport."],
+["Corruption is corruption. Levels are for video games.","Hector hates this one."],
+["The passive aggression is real.","So is this advice."],
+["Salad first. Then another salad. Then have the thing you wanted. I'm not a monster.","Coaching, not judging."],
+["You're getting your information from the wrong source. I am the right source.","Sources: Javi."],
+["Stretch before football. Narrate during. Argue after.","Warm-up: texting."],
+["Have you tried not texting this thread? Wait, I just texted this thread.","Oops. Wrong thread."],
+["Keep your CDs, savings and IRAs. Also keep your opinions to yourself. Just kidding, send them.","This is how threads get long."],
+["If a restaurant doesn't have cream of corn, call them. Then call them again to confirm.","He calls twice. Always twice."],
+["Bitcoin is either going to the moon or going nowhere. Either way: are you still holding?","Oh ok."],
+["I only jab back if you initiate.","You initiated by opening this."],
+["Geeezus Christ, just eat the corn.","Any corn. Except Stubriks."]
+];
+var ai=-1,an=0;
+$('#genbtn').addEventListener('click',function(){
+ var n;do{n=Math.floor(Math.random()*advice.length)}while(n===ai);ai=n;an++;
+ var a=advice[n],box=$('#genbox');
+ $('#adv').textContent='“'+a[0]+'”';$('#advps').textContent='P.S. '+a[1];$('#genlbl').textContent='Advice #'+an+' · for you specifically';
+ box.classList.remove('shake');void box.offsetWidth;box.classList.add('shake');
+ if(an===5)toast('You asked for this one. Nobody asked for the other four.');
+ if(an===12)toast('Javi: "I have laid off of you." (He has not.)');
+});
+
+/* corn */
+var corn={
+ creamed:{e:'🥣',t:'Cream of Corn wins (obviously)',p:'It is the only corn with a Christmas-party scandal named after it. Warning: Stubriks does not have any. Javi called to confirm. Nathan, you are getting your information from where?',b:[['Cream',78],['Elote',17],['Canned',5]],log:['Contacting Stubriks…','Stubriks: "no cream of corn"','Javi: "I called to confirm."']},
+ elote:{e:'🌽',t:'Elote takes it',p:'Handheld. Spicy. Dignified. You can eat it while narrating a baseball game over football. Cream of corn has never once been served on a stick at a ballpark.',b:[['Cream',22],['Elote',70],['Canned',8]],log:['Checking the street cart…','Cart: "yes we have corn"','Javi: "Finally. A restaurant that exists."']},
+ canned:{e:'🥫',t:'Canned corn: bold choice',p:'Shelf-stable, budget-friendly, and loved by exactly nobody in this chat. Your portfolio is also shelf-stable. Javi sees the lows and the highs, and this is the lows.',b:[['Cream',44],['Elote',51],['Canned',5]],log:['Opening can…','Can: "I am just corn"','Javi: "Oh ok."']}
+};
+var sel=null,busy=false,led=$('#led');
+document.querySelectorAll('.choice').forEach(function(c){c.addEventListener('click',function(){
+ document.querySelectorAll('.choice').forEach(function(x){x.setAttribute('aria-pressed','false')});
+ c.setAttribute('aria-pressed','true');sel=c.getAttribute('data-c');
+ $('#hint').textContent='Now swipe the card across the reader 👉';
+})});
+var fc=$('#fcard'),sz=$('#slotzone');
+function reset(){fc.classList.remove('run');fc.style.transform='translateX(0)';}
+function log(m,cls,d){return new Promise(function(r){setTimeout(function(){var x=document.createElement('div');x.textContent=m;if(cls)x.className=cls;$('#status').appendChild(x);r()},d)})}
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function swipe(){
+ if(busy)return;
+ if(!sel){toast('Pick a corn first. Javi has standards.');$('#choices').classList.remove('shake');void $('#choices').offsetWidth;$('#choices').classList.add('shake');return}
+ busy=true;var data=corn[sel];
+ $('#status').innerHTML='';$('#verdict').classList.remove('show');led.className='led wait';
+ var max=sz.clientWidth-fc.offsetWidth-8;
+ fc.classList.add('run');fc.style.transform='translateX('+max+'px)';
+ (async function(){
+  await log('> reading card… ','',100);
+  await log('> card: NOT A REAL CARD','y',500);
+  await sleep(450);
+  await log('> '+data.log[0],'',100);
+  await log('> '+data.log[1],'',900);
+  await log('> '+data.log[2],'y',800);
+  await log('> charging: $0.00 (nothing is collected)','',700);
+  await log('> Nathan objection: OVERRULED','bad',700);
+  led.className='led go';
+  var v=$('#verdict');$('#ve').textContent=data.e;$('#vt').textContent=data.t;$('#vp').textContent=data.p;
+  $('#bars').innerHTML=data.b.map(function(r){return '<div class="bar"><label>'+r[0]+'</label><div class="trk"><i data-w="'+r[1]+'"></i></div><em>'+r[1]+'%</em></div>'}).join('')+'<div style="font-size:12px;opacity:.6">Poll of 1 (Javi). Margin of error: Javi.</div>';
+  v.classList.add('show');
+  setTimeout(function(){document.querySelectorAll('#bars .trk i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%'})},60);
+  v.scrollIntoView({behavior:'smooth',block:'nearest'});
+  await sleep(1200);reset();busy=false;
+  $('#swipebtn').textContent='Swipe again (still $0.00)';
+ })();
+}
+$('#swipebtn').addEventListener('click',swipe);
+var drag=null;
+fc.addEventListener('pointerdown',function(e){if(busy)return;drag={x:e.clientX,o:0};fc.setPointerCapture(e.pointerId);fc.style.cursor='grabbing'});
+fc.addEventListener('pointermove',function(e){if(!drag)return;var max=sz.clientWidth-fc.offsetWidth-8;drag.o=Math.max(0,Math.min(max,e.clientX-drag.x));fc.style.transform='translateX('+drag.o+'px)'});
+function endDrag(){if(!drag)return;var max=sz.clientWidth-fc.offsetWidth-8,o=drag.o;drag=null;fc.style.cursor='grab';
+ if(o>max*.6){fc.classList.add('run');swipe()}else{fc.classList.add('run');fc.style.transform='translateX(0)';setTimeout(function(){fc.classList.remove('run')},950);if(o>20)toast('Too slow. Javi swipes faster than that.')}}
+fc.addEventListener('pointerup',endDrag);fc.addEventListener('pointercancel',endDrag);
+
+/* corruption board */
+var bd=[
+["Stubriks","Promised cream of corn by rumor. Delivered nothing. Javi called to confirm. Ruling: lying by omission.",92],
+["Whoever got Nathan's info","\"I don't know where you are getting your information.\" Nobody does. Investigation ongoing.",84],
+["Princess Hector","Has levels of corruption and acceptance of corruption. Insists \"corruption is corruption.\" Suspicious.",71],
+["The Canseco Ruling","That ball off his head was not a home run either. Everyone is still furious.",63],
+["GTFOHWTDS","An acronym. A movement. A threat. Nobody knows what it stands for.",55],
+["Playing the victim","\"The passive aggression is real.\" Rated highly aggressive for a passive thing.",40],
+["Football, but with baseball narration","Slight corruption of the sport. Javi calls it a public service.",30]
+];
+$('#board').innerHTML=bd.map(function(r){return '<li><div><h3>'+r[0]+'</h3><p>'+r[1]+'</p><div class="meter"><i data-w="'+r[2]+'"></i></div><div class="meter-lbl"><span>Fine</span><span>Corruption is corruption</span></div></div></li>'}).join('');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll('.meter i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%'});io.unobserve(e.target)}})},{threshold:.15});
+io.observe($('#board'));
+var jc=0;$('#jbtn').addEventListener('click',function(){jc++;$('#jcount').textContent=jc;var j=$('#jesus');j.classList.remove('shake');void j.offsetWidth;j.classList.add('shake');if(navigator.vibrate)navigator.vibrate(30);if(jc===10)toast('"Geeezus Christ!!!!" — Javi, probably')});
+})();
+</script>
+</body>
+</html>
